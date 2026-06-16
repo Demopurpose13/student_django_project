@@ -1,0 +1,46 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2 class="page-title">Students List</h2>
+
+<table class="student-table">
+
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Phone</th>
+        <th>Department</th>
+        <th colspan="2">Action</th>
+    </tr>
+
+    {% for student in students %}
+    <tr>
+        <td>{{ student.id }}</td>
+        <td>{{ student.name }}</td>
+        <td>{{ student.email }}</td>
+        <td>{{ student.phone }}</td>
+        <td>{{ student.department }}</td>
+
+        <td>
+            <a class="edit-btn"
+               href="/edit-student/{{ student.id }}/">
+                Edit
+            </a>
+        </td>
+
+        <td>
+            <a class="delete-btn"
+               href="/delete-student/{{ student.id }}/">
+                Delete
+            </a>
+        </td>
+    </tr>
+
+    
+    {% endfor %}
+
+</table>
+
+{% endblock %}

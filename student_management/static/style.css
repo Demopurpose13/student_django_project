@@ -1,0 +1,279 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ======================
+   Global
+====================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    color:white;
+}
+
+
+/* ======================
+   Navbar
+====================== */
+
+.navbar{
+    width:100%;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(255,255,255,0.1);
+    backdrop-filter:blur(10px);
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:white;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#ffd700;
+}
+
+/* ======================
+   Hero Section
+====================== */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:120px 20px;
+}
+
+.hero-content{
+    max-width:700px;
+}
+
+.hero-content h1{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:1.2rem;
+    line-height:1.8;
+    margin-bottom:35px;
+    color:#f1f1f1;
+}
+
+.hero-btn{
+    display:inline-block;
+    margin:10px;
+    padding:15px 35px;
+    background:#ffd700;
+    color:#333;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.hero-btn:hover{
+    background:white;
+    transform:translateY(-5px);
+}
+
+/* ======================
+   Container
+====================== */
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:120px auto 50px;
+}
+
+/* ======================
+   Form Card
+====================== */
+.card{
+    width: 100%;
+    max-width: 550px;
+    margin: 140px auto 50px auto;
+    padding: 40px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 15px 35px rgba(0,0,0,.25);
+}
+
+.card form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.card input{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    outline:none;
+    font-size:15px;
+}
+
+.card button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:50px;
+    background:#ffd700;
+    color:#333;
+    font-weight:600;
+}
+
+
+/* ======================
+   Student List
+====================== */
+
+.page-title{
+    text-align:center;
+    font-size:2rem;
+    margin-bottom:25px;
+}
+
+/* ======================
+   Table
+====================== */
+
+.student-table{
+    width:100%;
+    border-collapse:collapse;
+    overflow:hidden;
+    border-radius:15px;
+    background:white;
+    color:#333;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+.student-table th{
+    background:#667eea;
+    color:white;
+    padding:15px;
+}
+
+.student-table td{
+    padding:15px;
+    text-align:center;
+    color:black;
+}
+
+.student-table tr:nth-child(even){
+    background:#f7f7f7;
+}
+
+.student-table tr:hover{
+    background:#ececff;
+}
+
+/* ======================
+   Action Buttons
+====================== */
+
+.edit-btn{
+    display:inline-block;
+    padding:8px 15px;
+    background:#28a745;
+    color:white;
+    text-decoration:none;
+    border-radius:6px;
+    transition:.3s;
+}
+
+.edit-btn:hover{
+    background:#218838;
+}
+
+.delete-btn{
+    display:inline-block;
+    padding:8px 15px;
+    background:#dc3545;
+    color:white;
+    text-decoration:none;
+    border-radius:6px;
+    transition:.3s;
+}
+
+.delete-btn:hover{
+    background:#c82333;
+}
+
+/* ======================
+   General Buttons
+====================== */
+
+button{
+    border:none;
+    cursor:pointer;
+}
+
+/* ======================
+   Responsive
+====================== */
+
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .nav-links{
+        gap:15px;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero-content h1{
+        font-size:2.5rem;
+    }
+
+    .hero-content p{
+        font-size:1rem;
+    }
+
+    .card{
+        width:90%;
+        padding:25px;
+    }
+
+    .student-table{
+        display:block;
+        overflow-x:auto;
+    }
+}
+
