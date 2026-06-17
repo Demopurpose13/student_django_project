@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<section class="hero">
+    <div class="hero-content">
+
+        <h1>Welcome to Dashboard {{ request.user.username }} </h1>
+        <p>
+            Manage student records efficiently with a modern
+            Student Management System. 
+        </p>
+        <a href="/add-student" class="hero-btn">
+            Add Student
+        </a>
+
+        <a href="/students" class="hero-btn">
+            View Students
+        </a>
+        <a href="/logout" class="hero-btn">
+            Logout
+        </a>
+    </div>
+</section>
+{% endblock %}

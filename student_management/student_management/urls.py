@@ -21,7 +21,11 @@ from studentapp.views import (
     add_student,
     students,
     edit_student,
-    delete_student
+    delete_student,
+    register,
+    login,
+    dashboard,
+    logout,
 )
 
 urlpatterns = [
@@ -30,4 +34,8 @@ urlpatterns = [
     path('students/', students, name='students'),
     path('edit-student/<int:id>/', edit_student, name='edit_student'),
     path('delete-student/<int:id>/', delete_student, name='delete_student'),
+    path('register/', register, name='register'),
+    path('login/', login, name='login'),
+    path('dashboard/', dashboard, name='dashboard'),
+    path('logout/', logout, name='logout'),
 ]
