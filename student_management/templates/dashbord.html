@@ -2,7 +2,15 @@
 {% load static %}
 
 {% block content %}
+
 <section class="hero">
+    {% if messages %}
+        {% for message in messages %}
+        <div style="background:rgb(255, 1, 1); padding:10px; margin:10px">
+            {{ message }}
+        </div>
+        {% endfor %}
+      {% endif %}
     <div class="hero-content">
 
         <h1>Welcome to Dashboard {{ request.user.username }} </h1>

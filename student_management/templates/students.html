@@ -1,8 +1,16 @@
 {% extends 'base.html' %}
 
 {% block content %}
+<div class=" container">
+<h2 class="student-heading" >Students List</h2>
+{% if messages %}
+    {% for message in messages %}
+        <div class="alert-message">
+            {{ message }}
+        </div>
+    {% endfor %}
+{% endif %}
 
-<h2 class="page-title">Students List</h2>
 
 <table class="student-table">
 
@@ -42,5 +50,5 @@
     {% endfor %}
 
 </table>
-
+</div>
 {% endblock %}
